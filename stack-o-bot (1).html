@@ -1,0 +1,383 @@
+<!DOCTYPE HTML>
+<!--
+    Escape Velocity by HTML5 UP
+    html5up.net | @ajlkn
+    Free for personal and commercial use under the CCA 3.0 license
+-->
+<html>
+<head>
+    <title>Stack-O-Bot — Case Study | Fahed Zaher</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+
+<body class="is-preload">
+<div id="page-wrapper">
+
+    <!-- Header -->
+    <section id="header" class="wrapper case-study-header">
+        <div id="logo">
+            <h1><a href="index.html">FAHED ZAHER</a></h1>
+            <p>Game Audio · Sound Design · Music</p>
+        </div>
+
+        <!-- Navigation -->
+        <nav id="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="implementation.html">Implementation</a></li>
+                <li><a href="music.html">Music</a></li>
+                <li><a href="sound-design.html">Sound Design</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </section>
+
+    <!-- Case Study Header -->
+    <section class="wrapper style3">
+        <div class="title">Case Study</div>
+        <div class="container">
+            <header class="style1">
+                <h2>Stack-O-Bot</h2>
+                <p>Interactive Game Audio · Sound Design &amp; Implementation</p>
+            </header>
+
+            <p>
+                Stack-O-Bot is an Unreal Engine project for which I worked across both sound design
+                and interactive audio implementation. I redesigned the game's sound effects and
+                connected them to gameplay through Wwise and Unreal Engine Blueprints.
+            </p>
+            <p>
+                The audio direction developed into a grounded futuristic soundscape, with an emphasis
+                on clear gameplay feedback, responsive character abilities, and environmental detail.
+            </p>
+        </div>
+    </section>
+
+    <!-- Project Overview -->
+    <section class="wrapper style1">
+        <div class="title">Overview</div>
+        <div class="container">
+            <header class="style1">
+                <h2>Sound Design Meets Interactive Systems</h2>
+                <p>Designing the sounds and building the systems that bring them into the game.</p>
+            </header>
+
+            <p>
+                My work covered a broad range of the game's audio, from player movement and abilities
+                to environmental interactions, UI feedback, and gameplay events. Rather than treating
+                these sounds as isolated assets, I focused on making them respond to what was happening
+                in the game.
+            </p>
+            <p>
+                The project also involved redesigning the music supplied with the original Unreal
+                project and implementing it as an interactive Wwise music system. The music itself
+                was not composed for this project by me.
+            </p>
+
+            <div class="row">
+                <div class="col-4 col-12-medium">
+                    <section class="highlight">
+                        <h3>Engine</h3>
+                        <p>Unreal Engine 5.8</p>
+                    </section>
+                </div>
+                <div class="col-4 col-12-medium">
+                    <section class="highlight">
+                        <h3>Middleware</h3>
+                        <p>Wwise 2026</p>
+                    </section>
+                </div>
+                <div class="col-4 col-12-medium">
+                    <section class="highlight">
+                        <h3>My Role</h3>
+                        <p>Sound Designer &amp; Audio Implementer</p>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sound Design -->
+    <section class="wrapper style2">
+        <div class="title">Sound Design</div>
+        <div class="container">
+            <header class="style1">
+                <h2>A Grounded Futuristic Soundscape</h2>
+                <p>Audio designed to support the game's actions, spaces, and interactions.</p>
+            </header>
+
+            <p>
+                The final sound direction stayed grounded and futuristic. Rather than pushing toward
+                an exaggerated or highly cartoonish style, I kept the sounds focused on the actions
+                available to the player and the character of the game world.
+            </p>
+
+            <div class="feature-list">
+                <div class="row">
+                    <div class="col-6 col-12-medium">
+                        <section>
+                            <h3 class="icon solid fa-running">Player Movement &amp; Abilities</h3>
+                            <p>
+                                Designed sounds for footsteps, jumping, landing, falling, player
+                                spawning and damage, as well as the super-jump ability. Jetpack audio
+                                was designed across its ignition, sustained loop, and shutdown phases.
+                            </p>
+                        </section>
+                    </div>
+                    <div class="col-6 col-12-medium">
+                        <section>
+                            <h3 class="icon solid fa-hand-sparkles">Ability Feedback</h3>
+                            <p>
+                                Telekinesis audio was designed around its activation, held, and release
+                                behavior, with implementation details that help distinguish the ability's
+                                active and released states.
+                            </p>
+                        </section>
+                    </div>
+                    <div class="col-6 col-12-medium">
+                        <section>
+                            <h3 class="icon solid fa-cogs">Mechanical &amp; Object Sounds</h3>
+                            <p>
+                                Designed audio for spinning cogs, small mechanical details, a tilting
+                                metal beam, and object impacts involving stone and glass.
+                            </p>
+                        </section>
+                    </div>
+                    <div class="col-6 col-12-medium">
+                        <section>
+                            <h3 class="icon solid fa-cloud">Environmental Audio</h3>
+                            <p>
+                                Built layered environmental details including electrical loops and flying
+                                sparks, a moving hologram, satellite beeps, steam vents, water drips,
+                                wind fans, and gusts triggered by player interaction.
+                            </p>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Audio -->
+    <section class="wrapper style3">
+        <div class="title">Interactive Audio</div>
+        <div class="container">
+            <header class="style1">
+                <h2>Audio Driven by Gameplay</h2>
+                <p>Wwise systems connected to player actions, objects, and game states.</p>
+            </header>
+
+            <p>
+                The implementation uses Wwise events, containers, switches, states, RTPCs, and
+                Unreal Engine Blueprint logic to make audio respond to gameplay conditions. Random
+                and sequence containers provide variation and structured playback, while blend
+                containers and attenuation settings help shape how sounds behave in the game world.
+            </p>
+
+            <div class="feature-list">
+                <div class="row">
+                    <div class="col-6 col-12-medium">
+                        <section>
+                            <h3 class="icon solid fa-chart-line">Gameplay-Driven RTPCs</h3>
+                            <p>
+                                RTPCs control the behavior of falling objects according to their height
+                                and shape the player's landing response according to fall distance.
+                                A separate pitch RTPC adds variation when coins spawn rapidly.
+                            </p>
+                        </section>
+                    </div>
+                    <div class="col-6 col-12-medium">
+                        <section>
+                            <h3 class="icon solid fa-shoe-prints">Surface Switching</h3>
+                            <p>
+                                A surface switch selects the appropriate footstep and landing sounds
+                                according to the surface the player interacts with.
+                            </p>
+                        </section>
+                    </div>
+                    <div class="col-6 col-12-medium">
+                        <section>
+                            <h3 class="icon solid fa-filter">Ability Processing</h3>
+                            <p>
+                                Telekinesis uses low-pass filtering while the ability is held, helping
+                                distinguish its sustained state from the moment it is released.
+                            </p>
+                        </section>
+                    </div>
+                    <div class="col-6 col-12-medium">
+                        <section>
+                            <h3 class="icon solid fa-pause-circle">Pause &amp; Resume</h3>
+                            <p>
+                                Pause and resume behavior is connected to the audio system, including
+                                music ducking, pause feedback, and restoration of the mix when gameplay
+                                resumes.
+                            </p>
+                        </section>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Wwise &amp; Unreal Integration</h3>
+            <p>
+                Wwise events and game parameters are connected to gameplay through Unreal Engine
+                Blueprints. The project uses switches, states, RTPCs, positioning, emitter configuration,
+                attenuation curves, cone attenuation, and spatial audio alongside music playlists and
+                interactive music hierarchy.
+            </p>
+        </div>
+    </section>
+
+    <!-- Environmental Systems -->
+    <section class="wrapper style1">
+        <div class="title">Environmental Systems</div>
+        <div class="container">
+            <header class="style1">
+                <h2>Details That Make the World Feel Active</h2>
+                <p>Environmental sounds positioned and triggered within the level.</p>
+            </header>
+
+            <p>
+                Environmental audio combines looping elements with localized and interactive details.
+                Electrical sounds and sparks contribute continuous activity, while individual sources
+                such as satellite beeps, steam vents, and water drips give specific areas their own
+                points of interest.
+            </p>
+            <p>
+                A hologram sound follows the rotating hologram and uses cone attenuation. Wind fans
+                and gusts are also connected to player interaction, so the environment can respond
+                when the player steps onto the relevant area. Wwise Air Seed was used for the wind
+                sound design.
+            </p>
+        </div>
+    </section>
+
+    <!-- Interactive Music -->
+    <section class="wrapper style2">
+        <div class="title">Interactive Music</div>
+        <div class="container">
+            <header class="style1">
+                <h2>Redesigning &amp; Implementing the Existing Music</h2>
+                <p>Reworking the supplied music into a flexible in-game arrangement.</p>
+            </header>
+
+            <p>
+                The music originated from the Unreal project. I redesigned the supplied material and
+                implemented it in Wwise using a music playlist and interactive music hierarchy.
+                The arrangement can move between the full track and looping individual beat or piano
+                sections, allowing these elements to be mixed and matched during playback.
+            </p>
+            <p>
+                This work focused on the redesign and interactive implementation of the existing music,
+                rather than original composition.
+            </p>
+        </div>
+    </section>
+
+    <!-- Technical Challenges -->
+    <section class="wrapper style3">
+        <div class="title">Technical Challenges</div>
+        <div class="container">
+            <header class="style1">
+                <h2>Solving the Details Behind the Sound</h2>
+                <p>Three areas that required the most iteration during implementation.</p>
+            </header>
+
+            <div class="feature-list">
+                <div class="row">
+                    <div class="col-4 col-12-medium">
+                        <section>
+                            <h3 class="icon solid fa-headphones">Listener Configuration</h3>
+                            <p>
+                                Configuring the Unreal listener required balancing attenuation and
+                                panning behavior. The final setup uses the player for attenuation
+                                calculations while retaining the camera for panning.
+                            </p>
+                        </section>
+                    </div>
+                    <div class="col-4 col-12-medium">
+                        <section>
+                            <h3 class="icon solid fa-project-diagram">Blueprint Logic</h3>
+                            <p>
+                                Connecting gameplay behavior to the correct Wwise events and parameters
+                                required careful Blueprint logic so audio behavior followed the intended
+                                gameplay conditions.
+                            </p>
+                        </section>
+                    </div>
+                    <div class="col-4 col-12-medium">
+                        <section>
+                            <h3 class="icon solid fa-sliders-h">RTPC Implementation</h3>
+                            <p>
+                                Setting up RTPCs meant identifying the gameplay values that should drive
+                                an audible change, then mapping those values to useful sound behavior,
+                                including fall distance, object height, and rapid coin spawning.
+                            </p>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Result -->
+    <section class="wrapper style1">
+        <div class="title">Project Takeaways</div>
+        <div class="container">
+            <header class="style1">
+                <h2>Designing and Implementing as One Process</h2>
+                <p>Bringing sound design and interactive behavior together.</p>
+            </header>
+
+            <p>
+                Stack-O-Bot brought together sound design, Wwise authoring, and Unreal Engine
+                implementation. Working across both sides of the process meant considering not only
+                how each sound should feel, but also what should trigger it, how it should change during
+                gameplay, and how it should behave in the world.
+            </p>
+            <p>
+                The most valuable part of the project was working through the relationship between
+                gameplay logic and audio behavior, particularly listener configuration, Blueprint
+                integration, and the practical use of RTPCs. It strengthened my approach to building
+                audio systems where sound design and implementation inform one another.
+            </p>
+
+            <hr />
+
+            <ul class="actions special">
+                <li>
+                    <a href="implementation.html" class="button style2 large">Back to Implementation</a>
+                </li>
+                <li>
+                    <a href="index.html" class="button style1 large">Back to Home</a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section id="footer" class="wrapper">
+        <div class="container">
+            <div id="copyright">
+                <ul>
+                    <li>&copy; 2026 Fahed Zaher.</li>
+                    <li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<!-- Scripts -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.dropotron.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
