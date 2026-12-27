@@ -3013,5 +3013,17 @@ input, select, textarea {
 						#copyright ul li:first-child {
 							margin-top: 0;
 						}
+/* Image zoom on hover */
+.image.featured img {
+    transition: transform 0.3s ease;
+    cursor: zoom-in;
+}
 
+.image.featured {
+    overflow: hidden;
+}
+
+.image.featured:hover img {
+    transform: scale(1.15);
+}
 	}
