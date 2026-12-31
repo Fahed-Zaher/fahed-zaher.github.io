@@ -1845,19 +1845,19 @@ input, select, textarea {
 
 		@media screen and (min-width: 981px) {
 
-			.feature-list > .row > :nth-child(-n + 3) > section {
-				border-top: 0;
-				padding-top: 0;
-			}
+    /* Technical Challenges - 3 columns */
+    .feature-list > .row > :nth-child(-n + 3) > section {
+        border-top: 0;
+        padding-top: 0;
+    }
 
-		}
+    /* Sound Design - 2x2 layout */
+    .wrapper.style2 .feature-list > .row > :nth-child(-n + 2) > section {
+        border-top: 0;
+        padding-top: 0;
+    }
 
-		.feature-list h3 {
-			color: #e97770 !important;
-			margin: -0.35em 0 0.75em 0;
-			font-size: 1.15em;
-			letter-spacing: 0.05em;
-		}
+}
         .optimization-features h3 {
     color: #ffffff !important;
 }
