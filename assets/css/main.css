@@ -1842,23 +1842,27 @@ input, select, textarea {
 			padding-left: 5em;
 			position: relative;
 		}
-
-		@media screen and (min-width: 981px) {
+@media screen and (min-width: 981px) {
 
     /* Technical Challenges - 3 columns */
-    .feature-list > .row > :nth-child(-n + 3) > section {
+    .technical-challenges-list > .row > :nth-child(-n + 3) > section {
         border-top: 0;
         padding-top: 0;
     }
 
     /* Sound Design - 2x2 layout */
-    .wrapper.style2 .feature-list > .row > :nth-child(-n + 2) > section {
+    .sound-design-list > .row > :nth-child(-n + 2) > section {
         border-top: 0;
         padding-top: 0;
     }
 
-}
-        .optimization-features h3 {
+    /* Align Mechanical & Object Sounds with Environmental Audio */
+    .sound-design-list > .row > :nth-child(3) > section {
+        border-top: solid 1px #eee;
+        padding-top: 3em;
+    }
+
+}   .optimization-features h3 {
     color: #ffffff !important;
 }
 
