@@ -3018,3 +3018,17 @@ input, select, textarea {
 							margin-top: 0;
 						}
 	}
+/* Image Zoom on Hover */
+
+.image.featured {
+    overflow: hidden;
+}
+
+.image.featured img {
+    transition: transform 0.3s ease-in-out;
+    cursor: zoom-in;
+}
+
+.image.featured:hover img {
+    transform: scale(1.2);
+}
