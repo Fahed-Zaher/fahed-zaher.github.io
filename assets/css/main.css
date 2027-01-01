@@ -3018,8 +3018,6 @@ input, select, textarea {
 							margin-top: 0;
 						}
 	}
-/* Image Zoom Viewer */
-
 .zoom-overlay {
     position: fixed;
     inset: 0;
@@ -3028,14 +3026,20 @@ input, select, textarea {
     display: flex;
     align-items: center;
     justify-content: center;
+    overflow: hidden;
     cursor: zoom-out;
 }
 
 .zoom-overlay img {
+    display: block;
     max-width: 90vw;
     max-height: 90vh;
+    width: auto;
+    height: auto;
     object-fit: contain;
+    margin: 0;
     cursor: grab;
+    touch-action: none;
 }
 
 .zoom-overlay img:active {
@@ -3049,4 +3053,5 @@ input, select, textarea {
     color: white;
     font-size: 35px;
     cursor: pointer;
+    z-index: 2;
 }
