@@ -296,15 +296,13 @@
         </div>
 
         <!-- Implementation Screenshots -->
-        <div style="margin-top: 4em;">
-
-            <div class="image featured" style="margin-bottom: 3em;">
-                <img
-                    src="images/stackobot/Sound-Containers.png"
-                    alt="Wwise audio container hierarchy"
-                />
-            </div>
-
+      <div class="image featured" style="margin-bottom: 3em;">
+    <img
+        src="images/stackobot/LPF.png"
+        alt="Wwise low-pass filter setup for telekinesis"
+        class="zoomable-image"
+    />
+</div>
             <div class="image featured" style="margin-bottom: 3em;">
                 <img
                     src="images/stackobot/LPF.png"
@@ -453,6 +451,54 @@
 <script src="assets/js/breakpoints.min.js"></script>
 <script src="assets/js/util.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="https://unpkg.com/@panzoom/panzoom/dist/panzoom.min.js"></script>
 
+<script>
+document.querySelectorAll('.zoomable-image').forEach(img => {
+    img.style.cursor = 'zoom-in';
+
+    img.addEventListener('click', () => {
+        const overlay = document.createElement('div');
+        overlay.className = 'zoom-overlay';
+
+        const close = document.createElement('span');
+        close.className = 'zoom-close';
+        close.innerHTML = '&times;';
+
+        const zoomImage = document.createElement('img');
+        zoomImage.src = img.src;
+        zoomImage.alt = img.alt;
+
+        overlay.appendChild(zoomImage);
+        overlay.appendChild(close);
+        document.body.appendChild(overlay);
+
+        const zoom = Panzoom(zoomImage, {
+            maxScale: 3.5,
+            minScale: 1,
+            contain: 'outside'
+        });
+
+        overlay.addEventListener('wheel', zoom.zoomWithWheel);
+
+        function closeViewer() {
+            overlay.remove();
+            document.removeEventListener('keydown', handleKey);
+        }
+
+        function handleKey(e) {
+            if (e.key === 'Escape') closeViewer();
+        }
+
+        close.addEventListener('click', closeViewer);
+
+        overlay.addEventListener('click', e => {
+            if (e.target === overlay) closeViewer();
+        });
+
+        document.addEventListener('keydown', handleKey);
+    });
+});
+</script>
 </body>
 </html>
