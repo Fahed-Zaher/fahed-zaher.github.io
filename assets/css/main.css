@@ -3018,17 +3018,35 @@ input, select, textarea {
 							margin-top: 0;
 						}
 	}
-/* Image Zoom on Hover */
+/* Image Zoom Viewer */
 
-.image.featured {
-    overflow: hidden;
+.zoom-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(0, 0, 0, 0.95);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: zoom-out;
 }
 
-.image.featured img {
-    transition: transform 0.3s ease-in-out;
-    cursor: zoom-in;
+.zoom-overlay img {
+    max-width: 90vw;
+    max-height: 90vh;
+    object-fit: contain;
+    cursor: grab;
 }
 
-.image.featured:hover img {
-    transform: scale(1.2);
+.zoom-overlay img:active {
+    cursor: grabbing;
+}
+
+.zoom-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
 }
