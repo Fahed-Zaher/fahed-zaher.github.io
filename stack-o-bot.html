@@ -473,12 +473,13 @@ document.querySelectorAll('.zoomable-image').forEach(img => {
         overlay.appendChild(close);
         document.body.appendChild(overlay);
 
-        const zoom = Panzoom(zoomImage, {
-            maxScale: 3.5,
-            minScale: 1,
-            contain: 'outside'
-        });
-
+       const zoom = Panzoom(zoomImage, {
+    maxScale: 3.5,
+    minScale: 1,
+    contain: 'outside',
+    startX: 0,
+    startY: 0
+});
         overlay.addEventListener('wheel', zoom.zoomWithWheel);
 
         function closeViewer() {
